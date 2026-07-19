@@ -22,8 +22,7 @@ class AgentState(TypedDict):
 
 # 3. CONFIGURE GROQ AI INFERENCE CLIENT
 # Input your actual Groq API key string here
-GROQ_API_KEY = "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" 
-
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 llm = ChatGroq(
     groq_api_key=GROQ_API_KEY, 
     model_name="llama-3.3-70b-specdec", 
