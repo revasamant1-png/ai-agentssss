@@ -4,7 +4,7 @@ import base64
 from audio_recorder_streamlit import audio_recorder
 
 # Production URL Endpoint mapping configuration
-NBN_WEBHOOK_ENDPOINT = "https://revasamant383.app.n8n.cloud/webhook/f4ec194f-e987-4c04-974b-5abf5194e8ba"
+NBN_WEBHOOK_ENDPOINT = "https://revasamant4.app.n8n.cloud/webhook/f4ec194f-e987-4c04-974b-5abf5194e8ba"
 st.set_page_config(page_title="Enterprise System Gateway", layout="wide")
 st.markdown(
     """
